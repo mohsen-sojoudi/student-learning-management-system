@@ -1,0 +1,14 @@
+﻿# Local database configuration
+/config/database.php
+
+# Database backups
+/db/*.zip
+/db/*.sql
+
+# Error logs
+/admin/error_log
+/users/error_log
+
+# User-uploaded files
+/uploads/*
+!/uploads/index.php
